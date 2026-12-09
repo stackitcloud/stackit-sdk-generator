@@ -5,7 +5,7 @@ on: [pull_request, workflow_dispatch]
 permissions: {}
 
 env:
-  GO_VERSION_BUILD: "1.25"
+  GO_VERSION_BUILD: "1.26"
   JAVA_VERSION: "25"
 
 jobs:
