@@ -14,6 +14,7 @@ additionalProperties:
   scmConnection: scm:git@github.com:stackitcloud/stackit-sdk-java.git
   scmDeveloperConnection: scm:git@github.com:stackitcloud/stackit-sdk-java.git
   scmUrl: https://github.com/stackitcloud/stackit-sdk-java
+  useOneOfDiscriminatorLookup: true
 
 files:
   custom/serviceApi.mustache:
