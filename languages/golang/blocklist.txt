@@ -9,3 +9,4 @@ pim
 rabbitmq
 redis
 valkey
+iaas-v2alpha1
